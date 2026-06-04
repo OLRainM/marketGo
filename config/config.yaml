@@ -1,0 +1,41 @@
+# 服务器配置
+server:
+  port: 8080
+  mode: debug  # debug / release
+
+# MySQL数据库配置
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  username: root
+  password: your_password
+  database: computer_mall
+  charset: utf8mb4
+  parseTime: true
+  loc: Local
+  maxOpenConns: 100
+  maxIdleConns: 10
+  connMaxLifetime: 3600  # 秒
+
+# Redis配置
+redis:
+  host: 127.0.0.1
+  port: 6379
+  password: ""
+  db: 0
+  poolSize: 10
+  minIdleConns: 5
+
+# JWT配置
+jwt:
+  secret: your-secret-key-change-in-production
+  expireHours: 168  # token过期时间（小时）
+
+# 日志配置
+log:
+  level: info  # debug / info / warn / error
+  filename: logs/app.log
+  maxSize: 100  # 单个日志文件最大尺寸（MB）
+  maxBackups: 10  # 保留旧日志文件的最大数量
+  maxAge: 30  # 保留旧日志文件的最大天数
+  compress: true  # 是否压缩旧日志文件

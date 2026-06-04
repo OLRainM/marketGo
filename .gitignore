@@ -1,0 +1,55 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Config (if contains sensitive data)
+# config/config.yaml
+
+# Build output
+bin/
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+
+# 文档和提示词（不上传到 GitHub）
+order/
+docs/
+PROJECT_STRUCTURE.md
+COMPLETION_REPORT.md
+SQL_USAGE.md
+database_init.sql
+database_test_data.sql
+init.ps1
